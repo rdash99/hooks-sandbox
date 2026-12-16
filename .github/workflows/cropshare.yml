@@ -19,3 +19,5 @@ jobs:
     with:
       runs-on: ${{ vars.CROPSHARE_RUNS_ON || '"ubuntu-latest"' }}
       cropshare-version: main
+      runner-group: ${{ vars.CROPSHARE_RUNNER_GROUP }}
+      runner-labels: ${{ vars.CROPSHARE_RUNNER_LABELS }}
