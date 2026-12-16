@@ -18,3 +18,4 @@ jobs:
     uses: cropshareci/hooks/.github/workflows/check.yml@main
     with:
       runs-on: ${{ vars.CROPSHARE_RUNS_ON || '"self-hosted"' }}
+      cropshare-version: main
