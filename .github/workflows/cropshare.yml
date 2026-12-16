@@ -15,6 +15,6 @@ concurrency:
 
 jobs:
   cropshare:
-    uses: cropshareci/hooks/.github/workflows/check.yml@v1
+    uses: cropshareci/hooks/.github/workflows/check.yml@main
     with:
       runs-on: ${{ vars.CROPSHARE_RUNS_ON || '"self-hosted"' }}
